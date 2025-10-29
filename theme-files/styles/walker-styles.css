@@ -1,0 +1,4 @@
+@define-color border #F8F8F2;
+@define-color base alpha(#282A36, 0.95);
+@define-color selected-text #F8F8F2;
+@define-color text alpha(#F8F8F2, 0.5);

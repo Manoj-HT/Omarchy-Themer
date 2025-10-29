@@ -1,0 +1,3 @@
+/* Default Theme */
+@define-color foreground #F8F8F2;
+@define-color background alpha(#282A36, 0.1);
